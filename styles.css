@@ -644,8 +644,8 @@ header {
   border-bottom: 1px solid var(--line);
 }
 .top { border-bottom: none; }
-.brand { border-radius: 10px; box-shadow: 0 4px 12px rgba(0, 92, 230, 0.18); aspect-ratio: 1.53 !important; width: clamp(5.2rem, 11vw, 7.2rem) !important; }
-.brand img { position: static !important; width: 100% !important; height: 100% !important; object-fit: cover !important; transform: none !important; display: block; }
+.brand { border-radius: 10px; box-shadow: 0 4px 12px rgba(0, 92, 230, 0.18); aspect-ratio: 16 / 9 !important; width: clamp(7rem, 15vw, 10rem) !important; }
+.brand img { position: static !important; width: 100% !important; height: 100% !important; object-fit: contain !important; transform: none !important; display: block; }
 nav a { border-radius: 999px; padding: 6px 12px; transition: background .18s ease, color .18s ease; }
 nav a:hover { background: rgba(0, 92, 230, 0.09); color: var(--mint); }
 .outline { border-radius: 999px; background: #ffffff; color: var(--ink); border: 1px solid var(--line); }
