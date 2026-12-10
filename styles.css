@@ -687,35 +687,64 @@ nav a:hover { background: rgba(0, 92, 230, 0.09); color: var(--mint); }
 .language-picker a:hover { background: #eef5ff; color: var(--mint); }
 footer { border-top: 1px solid var(--line); background: #ffffff; color: var(--muted); }
 
-/* Launch Announcement Bar */
+/* PhotosFinder sales banner */
 .launch-bar {
-  background: linear-gradient(90deg, #003b9c 0%, #0066eb 52%, #00b8c4 100%);
-  color: #ffffff;
-  font-size: .94rem;
-  font-weight: 600;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+  background: linear-gradient(110deg, #082758 0%, #00469e 70%, #006b83 100%);
+  border-bottom: 1px solid #1977b5;
+  color: #fff;
 }
 .launch-inner {
-  display: flex;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  min-height: 76px;
+  padding-block: 10px;
+}
+.launch-inner img { display: block; width: 48px; height: 48px; }
+.launch-copy strong { display: block; font-size: 1rem; line-height: 1.25; }
+.launch-copy strong span {
+  display: inline-block;
+  margin-inline-start: .45rem;
+  font-size: .73rem;
+  font-weight: 650;
+  letter-spacing: .03em;
+  color: #c9eeff;
+}
+.launch-copy p { margin: .15rem 0 0; color: #edf6ff; font-size: .875rem; line-height: 1.28; }
+.purchase-link {
+  display: inline-flex;
+  min-height: 44px;
   align-items: center;
   justify-content: center;
-  gap: 10px;
-  padding: 11px 0;
-  flex-wrap: wrap;
-  text-align: center;
-}
-.launch-badge {
-  display: inline-block;
-  padding: 3px 11px;
+  padding: .55rem 1rem;
   border-radius: 999px;
-  background: #ffffff;
-  color: #003b9c;
-  font-size: .74rem;
-  font-weight: 800;
-  letter-spacing: .06em;
+  text-align: center;
+  text-decoration: none;
+  background: #fff;
+  color: #003477;
+  font-size: .9rem;
+  font-weight: 780;
+  line-height: 1.15;
 }
-.launch-bar a { color: #ffffff; text-decoration: none; }
-.launch-bar a:hover { text-decoration: underline; }
+.purchase-link:hover { background: #dceeff; }
+.purchase-link:focus-visible, .pf-details:focus-visible, .pf-cta:focus-visible {
+  outline: 2px solid #ffe177;
+  outline-offset: 3px;
+}
+.product-actions { display: flex; flex-wrap: wrap; align-items: baseline; gap: .55rem 1rem; }
+.pf-details { color: #fff; font-weight: 650; text-underline-offset: .22em; padding-block: .4rem; }
+.shop-feature { padding-top: 0; }
+.shop-feature .project-featured h2 { color: #fff; font-size: clamp(1.6rem, 3vw, 2.2rem); }
+header .brand { width: clamp(8.5rem, 19vw, 12.5rem); }
+@media (max-width: 430px) {
+  .launch-inner { gap: 8px; }
+  .launch-inner img { width: 34px; height: 34px; }
+  .launch-copy strong span { display: block; margin-inline-start: 0; }
+  .launch-copy p { font-size: .78rem; }
+  .purchase-link { padding-inline: .62rem; font-size: .82rem; max-width: 8.5rem; }
+  .top nav { flex-wrap: wrap; gap: .25rem .4rem; }
+}
 
 /* Featured PhotosFinder Release Card */
 .project.project-featured {
@@ -768,3 +797,18 @@ footer { border-top: 1px solid var(--line); background: #ffffff; color: var(--mu
 }
 
 .pf-video { grid-column: 1 / -1; width: 100%; aspect-ratio: 16 / 9; margin-top: 4px; border-radius: 20px; border: 1px solid rgb(255 255 255 / 28%); box-shadow: 0 12px 32px rgb(15 31 61 / 18%); background: #0b1628; display: block; max-height: 620px; }
+
+/* Anchor the open mobile language menu to the full header, not its trigger. */
+@media (max-width: 760px) {
+  .top { position: relative; z-index: 20; }
+  .top .language-picker { position: static; }
+  .top .language-picker ul {
+    inset-inline: auto 0;
+    top: 100%;
+    width: min(18rem, 100%);
+    max-height: min(24rem, 55vh);
+    overflow: auto;
+    overscroll-behavior: contain;
+  }
+  .top .language-picker a { min-height: 44px; display: flex; align-items: center; overflow-wrap: anywhere; }
+}
