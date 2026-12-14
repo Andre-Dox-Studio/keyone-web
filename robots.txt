@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.keyone.cz/sitemap.xml
