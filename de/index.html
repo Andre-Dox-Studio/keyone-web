@@ -4,9 +4,9 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="theme-color" content="#005ce6">
-    <meta name="description" content="KI-Beratung · Individuelle Entwicklung · KeyONE Studio">
+    <meta name="description" content="KeyONE Studio ist das kleine, unabhängige Studio von Andre Dox. Ich entwickle Websites und Apps, helfe bei Domains und automatisiere wiederkehrende Arbeit.">
     <title>KeyOne Studio · Andre Dox</title>
-    <link rel="stylesheet" href="/styles.css?v=20">
+    <link rel="stylesheet" href="/styles.css?v=21">
   <link rel="canonical" href="https://www.keyone.cz/de">
 
     <link rel="alternate" hreflang="cs" href="https://www.keyone.cz/cs">
@@ -26,7 +26,7 @@
     <link rel="alternate" hreflang="x-default" href="https://www.keyone.cz/">
     <link rel="icon" href="/keyone-studio-icon.png" type="image/png" sizes="64x64">
 </head>
-  <body>
+  <body class="studio-home">
     <a class="skip" href="#obsah">Zum Inhalt</a>
 
     <aside class="launch-bar" aria-labelledby="photosfinder-banner-title">
@@ -54,14 +54,12 @@
       <section class="shell hero">
         <div class="herotext">
           <p class="eyebrow"><span></span> UNABHÄNGIGES STUDIO VON ANDRE DOX</p>
-          <h1>Weniger Routine.<br><em>Mehr Raum für Ideen.</em></h1>
-          <p class="intro">Ich entwickle individuelle Apps und Automatisierungen und zeige, wie KI im Arbeitsalltag hilft.</p>
+          <h1>Websites und Apps nach Maß</h1>
+          <p class="intro">KeyONE Studio ist das kleine, unabhängige Studio von Andre Dox. Ich entwickle Websites und Apps, helfe bei Domains und automatisiere wiederkehrende Arbeit.</p>
           <div class="actions">
             <a class="button" href="#kontakt">Zusammenarbeit besprechen</a>
+            <a class="studio-secondary" href="#projekty">Projekte ansehen <span aria-hidden="true">↓</span></a>
           </div>
-        </div>
-        <div class="heroart" aria-hidden="true">
-          <img src="/keyone-emblem.webp" width="640" height="640" alt="">
         </div>
       </section>
       <section id="sluzby" class="light">
@@ -70,14 +68,24 @@
           <h2>So kann ich helfen</h2>
           <div class="service-list">
             <article>
-              <span class="glyph" aria-hidden="true">✳</span>
-              <h3>KI-Beratung</h3>
-              <p>Wir wählen ein Werkzeug und testen es an deiner konkreten Aufgabe.</p>
+              <span class="service-index" aria-hidden="true">01</span>
+              <h3>Webentwicklung</h3>
+              <p>Firmenwebsites, Portfolios und Produktseiten: vom Entwurf über die mobile Ansicht bis zur Veröffentlichung.</p>
             </article>
             <article>
-              <span class="glyph" aria-hidden="true">⌘</span>
-              <h3>Individuelle Entwicklung</h3>
-              <p>Von Routineaufgaben bis zum App-Prototyp. Wir beginnen mit deinem konkreten Ziel.</p>
+              <span class="service-index" aria-hidden="true">02</span>
+              <h3>Domainregistrierung</h3>
+              <p>Hilfe bei Domainwahl, Registrierung, DNS und Anbindung von Website oder E-Mail.</p>
+            </article>
+            <article>
+              <span class="service-index" aria-hidden="true">03</span>
+              <h3>App-Entwicklung</h3>
+              <p>Apps für Apple (macOS, iOS), Microsoft Windows und Android. Am Anfang steht die Frage, was die App leisten soll.</p>
+            </article>
+            <article>
+              <span class="service-index" aria-hidden="true">04</span>
+              <h3>Automatisierung und KI</h3>
+              <p>Alltägliche Werkzeuge verbinden und wiederkehrende Aufgaben mit Belegen oder Dateien vereinfachen.</p>
             </article>
           </div>
         </div>
@@ -86,20 +94,42 @@
         <p class="eyebrow"><span></span> STUDIOPROJEKTE</p>
         <h2>Ausgewählte Projekte</h2>
         <div class="projects">
-          <article class="project project-featured">
-            <img class="pf-icon" src="/photosfinder-icon.png" width="112" height="112" alt="PhotosFinder">
-            <div>
-              <p class="tag">macOS 14+</p>
-              <h3>PhotosFinder</h3>
-              <p>Alben aus Apple Fotos direkt im Finder. Smart-Filter, Sternebewertungen, Favoriten, Zwei-Fenster-Finder Manager und Originalexport.</p>
-              <p id="finder-manager"><strong>In Vorbereitung: eigenständiger Finder Manager</strong><br>
-              Den Dateimanager mit zwei Bereichen für Dateien und Fotoalben aus PhotosFinder entwickeln wir auch als eigenständige Mac-App. Nach der Veröffentlichung ist sie in einem aktiven Monats- oder Jahresabo von PhotosFinder ohne Aufpreis enthalten. Zusätzlich planen wir eine separate Lizenz zum Einmalkauf.</p>
-              <div class="product-actions">
+          <article class="project studio-feature">
+            <div class="studio-project-heading">
+              <img src="/photosfinder-icon.png" width="42" height="42" alt="">
+              <div><p class="tag">macOS 14+</p><h3>PhotosFinder</h3></div>
+            </div>
+            <p>Alben aus Apple Fotos direkt im Finder. Smart-Filter, Sternebewertungen, Favoriten, Zwei-Fenster-Finder Manager und Originalexport.</p>
+            <div class="product-actions">
                 <a class="pf-cta" href="https://shop.photosfinder.eu/de/photosfinder/account">Lizenz kaufen</a>
                 <a class="pf-details" href="https://www.photosfinder.eu/de/photosfinder/">Mehr erfahren <span aria-hidden="true">→</span></a>
               </div>
-            </div>
-            <video class="pf-video" controls playsinline preload="metadata" poster="/photosfinder-teaser-2026.jpg" src="/photosfinder-teaser-2026.mp4"></video>
+            <details class="studio-preview">
+              <summary>Vorschau ansehen</summary>
+              <video class="pf-video" controls playsinline preload="none" poster="/photosfinder-teaser-2026.jpg" src="/photosfinder-teaser-2026.mp4"></video>
+              <p id="finder-manager"><strong>In Vorbereitung: eigenständiger Finder Manager</strong><br>
+              Den Dateimanager mit zwei Bereichen für Dateien und Fotoalben aus PhotosFinder entwickeln wir auch als eigenständige Mac-App. Nach der Veröffentlichung ist sie in einem aktiven Monats- oder Jahresabo von PhotosFinder ohne Aufpreis enthalten. Zusätzlich planen wir eine separate Lizenz zum Einmalkauf.</p>
+            </details>
+          </article>
+          <article class="project">
+            <p class="tag">In Entwicklung</p>
+            <h3>DOX Browser</h3>
+            <p>Ein Mac-Browser mit Zugriff auf die DOX-Arbeitswerkzeuge.</p>
+          </article>
+          <article class="project">
+            <p class="tag">INTERNER ARBEITSBEREICH</p>
+            <h3>DOX Workspace</h3>
+            <p>Studio-Übersicht für Aufgaben, Websites und laufende Projekte.</p>
+          </article>
+          <article class="project">
+            <p class="tag">In Entwicklung</p>
+            <h3>DOX Storage Hub</h3>
+            <p>Ein Dateikatalog für interne und externe Laufwerke, auch wenn sie gerade nicht verbunden sind.</p>
+          </article>
+          <article class="project">
+            <p class="tag">PRIVATER PROTOTYP</p>
+            <h3>DOX HUB</h3>
+            <p>Interne Übersicht für Projekte, Websites und Werkzeuge. Die Quelldaten bleiben im privaten Workspace.</p>
           </article>
           <article class="project">
             <p class="tag">INTERNE AUTOMATISIERUNG</p>
@@ -110,56 +140,46 @@
               <p>Ein doppelt eingegangener Beleg bleibt als eine Kopie des Original-PDFs erhalten.</p>
             </details>
           </article>
-          <article class="project">
-            <p class="tag">PRIVATER PROTOTYP</p>
-            <h3>DOX HUB</h3>
-            <p>Interne Übersicht für Projekte, Websites und Werkzeuge. Die Quelldaten bleiben im privaten Workspace.</p>
-          </article>
-          <article class="project">
-            <p class="tag">KONZEPT</p>
-            <h3>KeyOne-App</h3>
-            <p>Telefon, Uhr und Computer als ein Schlüssel zur passwortlosen Anmeldung.</p>
-            <a class="textlink" href="/cs/aplikace-keyone/" hreflang="cs">Über die App</a>
-          </article>
-          <article class="project">
-            <p class="tag">IN ENTWICKLUNG</p>
-            <h3>DRIVER HUB</h3>
-            <p>Arbeitsübersicht für Kuriere und Fahrer. Der erste Test betrifft Bruttoeinnahmen bei Wolt.</p>
-          </article>
-          <article class="project">
-            <p class="tag">INTERNER ARBEITSBEREICH</p>
-            <h3>DOX Workspace</h3>
-            <p>Studio-Übersicht für Aufgaben, Websites und laufende Projekte.</p>
-          </article>
-          <article class="project">
-            <p class="tag">ENTWICKLERWERKZEUG</p>
-            <h3>Andre Dox Studio</h3>
-            <p>Oberflächen auf unterschiedlichen Geräten ansehen.</p>
-          </article>
-          <article class="project">
-            <p class="tag">COMMUNITY-PROJEKT</p>
-            <h3>PrideHub</h3>
-            <p>LGBTQ+-Veranstaltungen, Orte und Community in Prag.</p>
-          </article>
-          <article class="project">
-            <p class="tag">COMMUNITY-APP</p>
-            <h3>BoysHub</h3>
-            <p>Ein Community-Projekt für Web und Mobilgeräte.</p>
-          </article>
-          <article class="project">
-            <p class="tag">WEB-APP</p>
-            <h3>Chci PrEP</h3>
-            <p>Unabhängiges tschechisches Informationsprojekt zu PrEP.</p>
-          </article>
-          <article class="project">
-            <p class="tag">FILMPROJEKT</p>
-            <h3>Kinks Prague</h3>
-            <p>Ein Filmproduktionsprojekt aus Prag.</p>
-          </article>
         </div>
         <details class="more-projects">
           <summary>Weitere Studioprojekte</summary>
           <ul class="project-list">
+            <li>
+              <p class="tag">KONZEPT</p>
+            <h3>KeyOne-App</h3>
+            <p>Telefon, Uhr und Computer als ein Schlüssel zur passwortlosen Anmeldung.</p>
+            <a class="textlink" href="/cs/aplikace-keyone/" hreflang="cs">Über die App</a>
+            </li>
+            <li>
+              <p class="tag">IN ENTWICKLUNG</p>
+            <h3>DRIVER HUB</h3>
+            <p>Arbeitsübersicht für Kuriere und Fahrer. Der erste Test betrifft Bruttoeinnahmen bei Wolt.</p>
+            </li>
+            <li>
+              <p class="tag">ENTWICKLERWERKZEUG</p>
+            <h3>Andre Dox Studio</h3>
+            <p>Oberflächen auf unterschiedlichen Geräten ansehen.</p>
+            </li>
+            <li>
+              <p class="tag">COMMUNITY-PROJEKT</p>
+            <h3>PrideHub</h3>
+            <p>LGBTQ+-Veranstaltungen, Orte und Community in Prag.</p>
+            </li>
+            <li>
+              <p class="tag">COMMUNITY-APP</p>
+            <h3>BoysHub</h3>
+            <p>Ein Community-Projekt für Web und Mobilgeräte.</p>
+            </li>
+            <li>
+              <p class="tag">WEB-APP</p>
+            <h3>Chci PrEP</h3>
+            <p>Unabhängiges tschechisches Informationsprojekt zu PrEP.</p>
+            </li>
+            <li>
+              <p class="tag">FILMPROJEKT</p>
+            <h3>Kinks Prague</h3>
+            <p>Ein Filmproduktionsprojekt aus Prag.</p>
+            </li>
             <li>
               <h3>DOX Film Studio</h3>
               <p>Werkzeuge zur Vorbereitung und Produktion von Filmen.</p>

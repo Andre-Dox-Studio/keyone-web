@@ -4,9 +4,9 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="theme-color" content="#005ce6">
-    <meta name="description" content="Consultoría de IA · Desarrollo a medida · KeyONE Studio">
+    <meta name="description" content="KeyONE Studio es el pequeño estudio independiente de Andre Dox. Creo sitios web y aplicaciones, ayudo con los dominios y automatizo tareas repetitivas.">
     <title>KeyOne Studio · Andre Dox</title>
-    <link rel="stylesheet" href="/styles.css?v=20">
+    <link rel="stylesheet" href="/styles.css?v=21">
   <link rel="canonical" href="https://www.keyone.cz/es">
 
     <link rel="alternate" hreflang="cs" href="https://www.keyone.cz/cs">
@@ -26,7 +26,7 @@
     <link rel="alternate" hreflang="x-default" href="https://www.keyone.cz/">
     <link rel="icon" href="/keyone-studio-icon.png" type="image/png" sizes="64x64">
 </head>
-  <body>
+  <body class="studio-home">
     <a class="skip" href="#obsah">Ir al contenido</a>
 
     <aside class="launch-bar" aria-labelledby="photosfinder-banner-title">
@@ -54,14 +54,12 @@
       <section class="shell hero">
         <div class="herotext">
           <p class="eyebrow"><span></span> ESTUDIO INDEPENDIENTE DE ANDRE DOX</p>
-          <h1>Menos rutina.<br><em>Más espacio para crear.</em></h1>
-          <p class="intro">Desarrollo aplicaciones y automatizaciones a medida y enseño a usar la IA en el trabajo.</p>
+          <h1>Sitios web y aplicaciones a medida</h1>
+          <p class="intro">KeyONE Studio es el pequeño estudio independiente de Andre Dox. Creo sitios web y aplicaciones, ayudo con los dominios y automatizo tareas repetitivas.</p>
           <div class="actions">
             <a class="button" href="#kontakt">Hablemos de tu proyecto</a>
+            <a class="studio-secondary" href="#projekty">Ver proyectos <span aria-hidden="true">↓</span></a>
           </div>
-        </div>
-        <div class="heroart" aria-hidden="true">
-          <img src="/keyone-emblem.webp" width="640" height="640" alt="">
         </div>
       </section>
       <section id="sluzby" class="light">
@@ -70,14 +68,24 @@
           <h2>Cómo puedo ayudarte</h2>
           <div class="service-list">
             <article>
-              <span class="glyph" aria-hidden="true">✳</span>
-              <h3>Consultoría de IA</h3>
-              <p>Elegimos una herramienta y la probamos con una tarea real tuya.</p>
+              <span class="service-index" aria-hidden="true">01</span>
+              <h3>Creación de sitios web</h3>
+              <p>Sitios corporativos, portafolios y páginas de producto, desde el diseño y la versión móvil hasta la publicación.</p>
             </article>
             <article>
-              <span class="glyph" aria-hidden="true">⌘</span>
-              <h3>Desarrollo a medida</h3>
-              <p>De automatizar tareas a crear un primer prototipo, partimos de lo que necesitas resolver.</p>
+              <span class="service-index" aria-hidden="true">02</span>
+              <h3>Registro de dominios</h3>
+              <p>Ayuda para elegir y registrar el dominio, configurar el DNS y conectar el sitio o el correo.</p>
+            </article>
+            <article>
+              <span class="service-index" aria-hidden="true">03</span>
+              <h3>Desarrollo de aplicaciones</h3>
+              <p>Aplicaciones para Apple (macOS, iOS), Microsoft Windows y Android. Empezamos por definir qué debe hacer la aplicación.</p>
+            </article>
+            <article>
+              <span class="service-index" aria-hidden="true">04</span>
+              <h3>Automatización e IA</h3>
+              <p>Conectar herramientas habituales y simplificar tareas repetitivas con documentos o archivos.</p>
             </article>
           </div>
         </div>
@@ -86,20 +94,42 @@
         <p class="eyebrow"><span></span> PROYECTOS DEL ESTUDIO</p>
         <h2>Proyectos destacados</h2>
         <div class="projects">
-          <article class="project project-featured">
-            <img class="pf-icon" src="/photosfinder-icon.png" width="112" height="112" alt="PhotosFinder">
-            <div>
-              <p class="tag">macOS 14+</p>
-              <h3>PhotosFinder</h3>
-              <p>Explora los álbumes de Fotos directamente en Finder. Filtros inteligentes, estrellas, favoritos, Finder Manager de doble panel y exportación de originales.</p>
-              <p id="finder-manager"><strong>En preparación: Finder Manager como aplicación independiente</strong><br>
-              Estamos preparando el gestor de archivos y álbumes de Fotos de doble panel de PhotosFinder como una aplicación independiente para Mac. Cuando se publique, estará incluida sin coste adicional con una suscripción mensual o anual activa a PhotosFinder. También tenemos previsto ofrecer una licencia independiente de pago único.</p>
-              <div class="product-actions">
+          <article class="project studio-feature">
+            <div class="studio-project-heading">
+              <img src="/photosfinder-icon.png" width="42" height="42" alt="">
+              <div><p class="tag">macOS 14+</p><h3>PhotosFinder</h3></div>
+            </div>
+            <p>Explora los álbumes de Fotos directamente en Finder. Filtros inteligentes, estrellas, favoritos, Finder Manager de doble panel y exportación de originales.</p>
+            <div class="product-actions">
                 <a class="pf-cta" href="https://shop.photosfinder.eu/es/photosfinder/account">Comprar licencia</a>
                 <a class="pf-details" href="https://www.photosfinder.eu/es/photosfinder/">Más información <span aria-hidden="true">→</span></a>
               </div>
-            </div>
-            <video class="pf-video" controls playsinline preload="metadata" poster="/photosfinder-teaser-2026.jpg" src="/photosfinder-teaser-2026.mp4"></video>
+            <details class="studio-preview">
+              <summary>Ver demostración</summary>
+              <video class="pf-video" controls playsinline preload="none" poster="/photosfinder-teaser-2026.jpg" src="/photosfinder-teaser-2026.mp4"></video>
+              <p id="finder-manager"><strong>En preparación: Finder Manager como aplicación independiente</strong><br>
+              Estamos preparando el gestor de archivos y álbumes de Fotos de doble panel de PhotosFinder como una aplicación independiente para Mac. Cuando se publique, estará incluida sin coste adicional con una suscripción mensual o anual activa a PhotosFinder. También tenemos previsto ofrecer una licencia independiente de pago único.</p>
+            </details>
+          </article>
+          <article class="project">
+            <p class="tag">En desarrollo</p>
+            <h3>DOX Browser</h3>
+            <p>Un navegador para Mac con acceso a las herramientas de trabajo de DOX.</p>
+          </article>
+          <article class="project">
+            <p class="tag">ESPACIO DE TRABAJO INTERNO</p>
+            <h3>DOX Workspace</h3>
+            <p>Seguimiento de tareas, webs y proyectos en curso del estudio.</p>
+          </article>
+          <article class="project">
+            <p class="tag">En desarrollo</p>
+            <h3>DOX Storage Hub</h3>
+            <p>Un catálogo de archivos de discos internos y externos, incluso cuando están desconectados.</p>
+          </article>
+          <article class="project">
+            <p class="tag">PROTOTIPO PRIVADO</p>
+            <h3>DOX HUB</h3>
+            <p>Panel interno de proyectos, sitios y herramientas. Los datos de origen quedan en un espacio privado.</p>
           </article>
           <article class="project">
             <p class="tag">AUTOMATIZACIÓN INTERNA</p>
@@ -110,56 +140,46 @@
               <p>Si un documento llega dos veces, conserva una sola copia del PDF original.</p>
             </details>
           </article>
-          <article class="project">
-            <p class="tag">PROTOTIPO PRIVADO</p>
-            <h3>DOX HUB</h3>
-            <p>Panel interno de proyectos, sitios y herramientas. Los datos de origen quedan en un espacio privado.</p>
-          </article>
-          <article class="project">
-            <p class="tag">CONCEPTO</p>
-            <h3>Aplicación KeyOne</h3>
-            <p>El teléfono, el reloj y el ordenador forman una llave para iniciar sesión sin contraseña.</p>
-            <a class="textlink" href="/cs/aplikace-keyone/" hreflang="cs">Sobre la aplicación</a>
-          </article>
-          <article class="project">
-            <p class="tag">EN DESARROLLO</p>
-            <h3>DRIVER HUB</h3>
-            <p>Panel de trabajo para repartidores y conductores. La primera prueba se centra en los ingresos brutos de Wolt.</p>
-          </article>
-          <article class="project">
-            <p class="tag">ESPACIO DE TRABAJO INTERNO</p>
-            <h3>DOX Workspace</h3>
-            <p>Seguimiento de tareas, webs y proyectos en curso del estudio.</p>
-          </article>
-          <article class="project">
-            <p class="tag">HERRAMIENTA DE DESARROLLO</p>
-            <h3>Andre Dox Studio</h3>
-            <p>Vista previa de interfaces en distintos dispositivos.</p>
-          </article>
-          <article class="project">
-            <p class="tag">PROYECTO COMUNITARIO</p>
-            <h3>PrideHub</h3>
-            <p>Eventos, lugares y vida de la comunidad LGBTQ+ en Praga.</p>
-          </article>
-          <article class="project">
-            <p class="tag">APLICACIÓN COMUNITARIA</p>
-            <h3>BoysHub</h3>
-            <p>Proyecto comunitario para web y móvil.</p>
-          </article>
-          <article class="project">
-            <p class="tag">APLICACIÓN WEB</p>
-            <h3>Chci PrEP</h3>
-            <p>Proyecto checo independiente de información sobre PrEP.</p>
-          </article>
-          <article class="project">
-            <p class="tag">PROYECTO CINEMATOGRÁFICO</p>
-            <h3>Kinks Prague</h3>
-            <p>Proyecto de producción cinematográfica en Praga.</p>
-          </article>
         </div>
         <details class="more-projects">
           <summary>Más proyectos del estudio</summary>
           <ul class="project-list">
+            <li>
+              <p class="tag">CONCEPTO</p>
+            <h3>Aplicación KeyOne</h3>
+            <p>El teléfono, el reloj y el ordenador forman una llave para iniciar sesión sin contraseña.</p>
+            <a class="textlink" href="/cs/aplikace-keyone/" hreflang="cs">Sobre la aplicación</a>
+            </li>
+            <li>
+              <p class="tag">EN DESARROLLO</p>
+            <h3>DRIVER HUB</h3>
+            <p>Panel de trabajo para repartidores y conductores. La primera prueba se centra en los ingresos brutos de Wolt.</p>
+            </li>
+            <li>
+              <p class="tag">HERRAMIENTA DE DESARROLLO</p>
+            <h3>Andre Dox Studio</h3>
+            <p>Vista previa de interfaces en distintos dispositivos.</p>
+            </li>
+            <li>
+              <p class="tag">PROYECTO COMUNITARIO</p>
+            <h3>PrideHub</h3>
+            <p>Eventos, lugares y vida de la comunidad LGBTQ+ en Praga.</p>
+            </li>
+            <li>
+              <p class="tag">APLICACIÓN COMUNITARIA</p>
+            <h3>BoysHub</h3>
+            <p>Proyecto comunitario para web y móvil.</p>
+            </li>
+            <li>
+              <p class="tag">APLICACIÓN WEB</p>
+            <h3>Chci PrEP</h3>
+            <p>Proyecto checo independiente de información sobre PrEP.</p>
+            </li>
+            <li>
+              <p class="tag">PROYECTO CINEMATOGRÁFICO</p>
+            <h3>Kinks Prague</h3>
+            <p>Proyecto de producción cinematográfica en Praga.</p>
+            </li>
             <li>
               <h3>DOX Film Studio</h3>
               <p>Herramientas para preparar y producir películas.</p>

@@ -4,9 +4,9 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="theme-color" content="#005ce6">
-    <meta name="description" content="KeyOne Studio: AI konzultace, vývoj a digitální produkty Andre Doxe.">
+    <meta name="description" content="KeyONE Studio je malé nezávislé studio Andre Doxe. Tvořím weby a aplikace, pomáhám s doménami a automatizuji práci, která se zbytečně opakuje.">
     <title>KeyOne Studio · Andre Dox</title>
-    <link rel="stylesheet" href="/styles.css?v=20">
+    <link rel="stylesheet" href="/styles.css?v=21">
   <link rel="canonical" href="https://www.keyone.cz/cs">
 
     <link rel="alternate" hreflang="cs" href="https://www.keyone.cz/cs">
@@ -26,7 +26,7 @@
     <link rel="alternate" hreflang="x-default" href="https://www.keyone.cz/">
     <link rel="icon" href="/keyone-studio-icon.png" type="image/png" sizes="64x64">
 </head>
-  <body>
+  <body class="studio-home">
     <a class="skip" href="#obsah">Přejít na obsah</a>
 
     <aside class="launch-bar" aria-labelledby="photosfinder-banner-title">
@@ -54,14 +54,12 @@
       <section class="shell hero">
         <div class="herotext">
           <p class="eyebrow"><span></span> NEZÁVISLÉ STUDIO ANDRE DOXE</p>
-          <h1>Méně rutiny.<br><em>Více prostoru tvořit.</em></h1>
-          <p class="intro">Vyvíjím aplikace a automatizace na míru. A učím, jak využít AI při skutečné práci.</p>
+          <h1>Weby a aplikace na míru</h1>
+          <p class="intro">KeyONE Studio je malé nezávislé studio Andre Doxe. Tvořím weby a aplikace, pomáhám s doménami a automatizuji práci, která se zbytečně opakuje.</p>
           <div class="actions">
             <a class="button" href="#kontakt">Probrat spolupráci</a>
+            <a class="studio-secondary" href="#projekty">Prohlédnout projekty <span aria-hidden="true">↓</span></a>
           </div>
-        </div>
-        <div class="heroart" aria-hidden="true">
-          <img src="/keyone-emblem.webp" width="640" height="640" alt="">
         </div>
       </section>
       <section id="sluzby" class="light">
@@ -70,14 +68,24 @@
           <h2>S čím ti pomůžu</h2>
           <div class="service-list">
             <article>
-              <span class="glyph" aria-hidden="true">✳</span>
-              <h3>AI konzultace</h3>
-              <p>Společně projdeme konkrétní úkol, vybereme vhodný nástroj a zkusíme si první postup na tvém příkladu.</p>
+              <span class="service-index" aria-hidden="true">01</span>
+              <h3>Tvorba webů</h3>
+              <p>Prezentační weby, portfolia a produktové stránky. Od návrhu přes mobilní verzi až po nasazení.</p>
             </article>
             <article>
-              <span class="glyph" aria-hidden="true">⌘</span>
-              <h3>Vývoj na míru</h3>
-              <p>Od automatizace opakované práce po první prototyp aplikace. Začneme tím, co má nový nástroj vyřešit.</p>
+              <span class="service-index" aria-hidden="true">02</span>
+              <h3>Registrace domén</h3>
+              <p>Pomoc s výběrem a registrací domény, nastavením DNS a připojením webu nebo e-mailu.</p>
+            </article>
+            <article>
+              <span class="service-index" aria-hidden="true">03</span>
+              <h3>Vývoj aplikací</h3>
+              <p>Aplikace pro Apple (macOS, iOS), Microsoft Windows a Android. Začneme tím, co má aplikace umět.</p>
+            </article>
+            <article>
+              <span class="service-index" aria-hidden="true">04</span>
+              <h3>Automatizace a AI</h3>
+              <p>Propojování běžných nástrojů a zjednodušování opakované práce, třeba s doklady nebo soubory.</p>
             </article>
           </div>
         </div>
@@ -86,20 +94,42 @@
         <p class="eyebrow"><span></span> STUDIO V PRAXI</p>
         <h2>Vybrané projekty</h2>
         <div class="projects">
-          <article class="project project-featured">
-            <img class="pf-icon" src="/photosfinder-icon.png" width="112" height="112" alt="PhotosFinder">
-            <div>
-              <p class="tag">macOS 14+</p>
-              <h3>PhotosFinder</h3>
-              <p>Alba ze systémové knihovny Fotek přímo ve Finderu. Chytré filtry, hodnocení hvězdičkami, oblíbené, integrovaný dvoupanelový Finder Manager a export originálů i presetů pro sociální sítě.</p>
-              <p id="finder-manager"><strong>Připravujeme samostatný Finder Manager</strong><br>
-              Dvoupanelový správce souborů a alb z Fotek, který znáš z PhotosFinderu, chystáme i jako samostatnou aplikaci pro Mac. S aktivním měsíčním nebo ročním předplatným PhotosFinderu ji po vydání budeš moct používat bez příplatku. Pro ostatní plánujeme samostatnou jednorázovou licenci.</p>
-              <div class="product-actions">
+          <article class="project studio-feature">
+            <div class="studio-project-heading">
+              <img src="/photosfinder-icon.png" width="42" height="42" alt="">
+              <div><p class="tag">macOS 14+</p><h3>PhotosFinder</h3></div>
+            </div>
+            <p>Alba ze systémové knihovny Fotek přímo ve Finderu. Chytré filtry, hodnocení hvězdičkami, oblíbené, integrovaný dvoupanelový Finder Manager a export originálů i presetů pro sociální sítě.</p>
+            <div class="product-actions">
                 <a class="pf-cta" href="https://shop.photosfinder.eu/photosfinder/ucet">Koupit licenci</a>
                 <a class="pf-details" href="https://www.photosfinder.eu/">Jak PhotosFinder funguje <span aria-hidden="true">→</span></a>
               </div>
-            </div>
-            <video class="pf-video" controls playsinline preload="metadata" poster="/photosfinder-teaser-2026.jpg" src="/photosfinder-teaser-2026.mp4"></video>
+            <details class="studio-preview">
+              <summary>Přehrát ukázku</summary>
+              <video class="pf-video" controls playsinline preload="none" poster="/photosfinder-teaser-2026.jpg" src="/photosfinder-teaser-2026.mp4"></video>
+              <p id="finder-manager"><strong>Připravujeme samostatný Finder Manager</strong><br>
+              Dvoupanelový správce souborů a alb z Fotek, který znáš z PhotosFinderu, chystáme i jako samostatnou aplikaci pro Mac. S aktivním měsíčním nebo ročním předplatným PhotosFinderu ji po vydání budeš moct používat bez příplatku. Pro ostatní plánujeme samostatnou jednorázovou licenci.</p>
+            </details>
+          </article>
+          <article class="project">
+            <p class="tag">Ve vývoji</p>
+            <h3>DOX Browser</h3>
+            <p>Prohlížeč pro Mac s přístupem k pracovním nástrojům DOX.</p>
+          </article>
+          <article class="project">
+            <p class="tag">INTERNÍ PRACOVNÍ PROSTOR</p>
+            <h3>DOX Workspace</h3>
+            <p>Pracovní prostor studia pro přehled úkolů, webů a rozpracovaných projektů.</p>
+          </article>
+          <article class="project">
+            <p class="tag">Ve vývoji</p>
+            <h3>DOX Storage Hub</h3>
+            <p>Katalog souborů na interních i externích discích, i když zrovna nejsou připojené.</p>
+          </article>
+          <article class="project">
+            <p class="tag">SOUKROMÝ PROTOTYP</p>
+            <h3>DOX HUB</h3>
+            <p>Projekty, weby a pracovní nástroje v jednom interním přehledu. Zdrojová data zůstávají v soukromém Workspace.</p>
           </article>
           <article class="project">
             <p class="tag">INTERNÍ AUTOMATIZACE</p>
@@ -110,56 +140,46 @@
               <p>Například: stejný doklad přijde dvakrát. V archivu zůstane jedna kopie původního PDF.</p>
             </details>
           </article>
-          <article class="project">
-            <p class="tag">SOUKROMÝ PROTOTYP</p>
-            <h3>DOX HUB</h3>
-            <p>Projekty, weby a pracovní nástroje v jednom interním přehledu. Zdrojová data zůstávají v soukromém Workspace.</p>
-          </article>
-          <article class="project">
-            <p class="tag">KONCEPT</p>
-            <h3>Aplikace KeyOne</h3>
-            <p>Telefon, hodinky a počítač jako jeden klíč k přihlašování bez hesla.</p>
-            <a class="textlink" href="/cs/aplikace-keyone">O aplikaci</a>
-          </article>
-          <article class="project">
-            <p class="tag">PŘIPRAVUJEME</p>
-            <h3>DRIVER HUB</h3>
-            <p>Přehled práce pro kurýry a řidiče. První test se soustředí na hrubé výdělky z Woltu.</p>
-          </article>
-          <article class="project">
-            <p class="tag">INTERNÍ PRACOVNÍ PROSTOR</p>
-            <h3>DOX Workspace</h3>
-            <p>Pracovní prostor studia pro přehled úkolů, webů a rozpracovaných projektů.</p>
-          </article>
-          <article class="project">
-            <p class="tag">VÝVOJÁŘSKÝ NÁSTROJ</p>
-            <h3>Andre Dox Studio</h3>
-            <p>Vývojářský nástroj s náhledy rozhraní pro různá zařízení.</p>
-          </article>
-          <article class="project">
-            <p class="tag">KOMUNITNÍ PROJEKT</p>
-            <h3>PrideHub</h3>
-            <p>Přehled LGBTQ+ akcí, míst a komunitního dění v Praze.</p>
-          </article>
-          <article class="project">
-            <p class="tag">KOMUNITNÍ APLIKACE</p>
-            <h3>BoysHub</h3>
-            <p>Komunitní projekt ve webové a mobilní variantě.</p>
-          </article>
-          <article class="project">
-            <p class="tag">WEBOVÁ APLIKACE</p>
-            <h3>Chci PrEP</h3>
-            <p>Samostatný český informační projekt věnovaný PrEP.</p>
-          </article>
-          <article class="project">
-            <p class="tag">FILMOVÝ PROJEKT</p>
-            <h3>Kinks Prague</h3>
-            <p>Projekt pražské filmové produkce.</p>
-          </article>
         </div>
         <details class="more-projects">
           <summary>Další projekty studia</summary>
           <ul class="project-list">
+            <li>
+              <p class="tag">KONCEPT</p>
+            <h3>Aplikace KeyOne</h3>
+            <p>Telefon, hodinky a počítač jako jeden klíč k přihlašování bez hesla.</p>
+            <a class="textlink" href="/cs/aplikace-keyone">O aplikaci</a>
+            </li>
+            <li>
+              <p class="tag">PŘIPRAVUJEME</p>
+            <h3>DRIVER HUB</h3>
+            <p>Přehled práce pro kurýry a řidiče. První test se soustředí na hrubé výdělky z Woltu.</p>
+            </li>
+            <li>
+              <p class="tag">VÝVOJÁŘSKÝ NÁSTROJ</p>
+            <h3>Andre Dox Studio</h3>
+            <p>Vývojářský nástroj s náhledy rozhraní pro různá zařízení.</p>
+            </li>
+            <li>
+              <p class="tag">KOMUNITNÍ PROJEKT</p>
+            <h3>PrideHub</h3>
+            <p>Přehled LGBTQ+ akcí, míst a komunitního dění v Praze.</p>
+            </li>
+            <li>
+              <p class="tag">KOMUNITNÍ APLIKACE</p>
+            <h3>BoysHub</h3>
+            <p>Komunitní projekt ve webové a mobilní variantě.</p>
+            </li>
+            <li>
+              <p class="tag">WEBOVÁ APLIKACE</p>
+            <h3>Chci PrEP</h3>
+            <p>Samostatný český informační projekt věnovaný PrEP.</p>
+            </li>
+            <li>
+              <p class="tag">FILMOVÝ PROJEKT</p>
+            <h3>Kinks Prague</h3>
+            <p>Projekt pražské filmové produkce.</p>
+            </li>
             <li>
               <h3>DOX Film Studio</h3>
               <p>Nástroje pro přípravu a tvorbu filmových projektů.</p>

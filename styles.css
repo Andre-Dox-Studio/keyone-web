@@ -812,3 +812,152 @@ header .brand { width: clamp(8.5rem, 19vw, 12.5rem); }
   }
   .top .language-picker a { min-height: 44px; display: flex; align-items: center; overflow-wrap: anywhere; }
 }
+
+/* KeyONE Studio home: a small portfolio, independent of the shop layout. */
+.studio-home {
+  background: #f5f8fe;
+}
+.studio-home main > .hero {
+  min-height: 0;
+  display: block;
+  margin-block: clamp(18px, 3vw, 36px);
+  padding: clamp(26px, 6vw, 78px);
+  border: 1px solid #d5e4fa;
+  border-radius: clamp(16px, 3vw, 32px);
+  background:
+    linear-gradient(90deg, #fff 20%, #edf5ff 100%);
+}
+.studio-home .hero h1 {
+  font-size: clamp(2.15rem, 5.7vw, 4.65rem);
+  line-height: 1.06;
+  letter-spacing: -.05em;
+  max-width: 20ch;
+  text-wrap: balance;
+}
+.studio-home .hero .intro {
+  max-width: 58ch;
+  margin: 18px 0 24px;
+  font-size: clamp(1rem, 1.7vw, 1.2rem);
+}
+.studio-home .hero .actions {
+  gap: .55rem 1.2rem;
+}
+.studio-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  min-height: 44px;
+  color: #084fac;
+  font-weight: 650;
+}
+.studio-home .section {
+  padding-block: clamp(36px, 6vw, 74px);
+}
+.studio-home .section h2 {
+  font-size: clamp(1.75rem, 4vw, 2.85rem);
+  line-height: 1.1;
+}
+.studio-home .section .eyebrow {
+  margin-bottom: .65rem;
+  color: #305985;
+}
+.studio-home :is(.service-list, .projects) {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16.8rem), 1fr));
+  gap: 12px;
+  margin-top: 20px;
+  border: 0;
+}
+.studio-home .service-list {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.studio-home :is(.service-list article, .projects .project) {
+  display: block;
+  min-width: 0;
+  padding: 16px 18px;
+  background: #fff;
+  border: 1px solid #d5e4fa;
+  border-radius: 14px;
+}
+.studio-home .projects .project {
+  border-radius: 14px !important;
+  box-shadow: none;
+  transition: none;
+}
+.studio-home .projects .project:hover {
+  transform: none;
+  box-shadow: 0 6px 16px #10489212;
+}
+.studio-home .service-index {
+  display: inline-block;
+  margin-bottom: .65rem;
+  color: #14539a;
+  background: #eaf3ff;
+  padding: .18rem .5rem;
+  border-radius: .35rem;
+  font: 700 .83rem/1.4 system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+.studio-home .section h3 {
+  font-size: 1.14rem;
+  line-height: 1.25;
+  letter-spacing: -.018em;
+}
+.studio-home :is(.service-list article, .projects .project, .project-list li) p:not(.tag) {
+  margin: .4rem 0 0;
+  font-size: .96rem;
+  color: #435976;
+}
+.studio-home :is(.projects, .project-list) .tag {
+  margin: 0 0 .35rem;
+  color: #245c98;
+  font-size: .77rem;
+  letter-spacing: .045em;
+}
+.studio-home .studio-feature {
+  border-color: #9dc6ff !important;
+  background: #f7fbff !important;
+}
+.studio-project-heading {
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+}
+.studio-home .product-actions {
+  margin-top: .55rem;
+  gap: .1rem .75rem;
+}
+.studio-home .product-actions a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-block: .2rem;
+  color: #084fac;
+  font-size: .91rem;
+  font-weight: 700;
+}
+.studio-home .studio-preview { margin-top: 0; }
+.studio-home :is(.studio-preview,.more-projects) > summary {
+  display: list-item;
+  min-height: 44px;
+  padding-block: .6rem;
+  color: #084fac;
+}
+.studio-home .pf-video { margin-block: .3rem .6rem; border-radius: 9px; }
+.studio-home .project-list {
+  gap: 10px 18px;
+}
+.studio-home .project-list li { min-width: 0; }
+.studio-home #kontakt {
+  border-top: 1px solid var(--line);
+}
+.studio-home #kontakt > p:not(.eyebrow) { max-width: 52ch; }
+.studio-home .launch-inner { grid-template-columns: auto minmax(0,1fr) minmax(0,max-content); }
+.studio-home .purchase-link { overflow-wrap: anywhere; }
+@media (max-width: 920px) {
+  .studio-home .service-list { grid-template-columns: repeat(2, minmax(0,1fr)); }
+}
+@media (max-width: 545px) {
+  .studio-home .service-list { grid-template-columns: 1fr; }
+  .studio-home .launch-inner { column-gap: .6rem; }
+  .studio-home .launch-inner .purchase-link { max-inline-size: 7rem; }
+}

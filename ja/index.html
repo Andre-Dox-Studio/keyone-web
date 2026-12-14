@@ -4,9 +4,9 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="theme-color" content="#005ce6">
-    <meta name="description" content="AIコンサルティング · オーダーメイド開発 · KeyONE Studio">
+    <meta name="description" content="KeyONE StudioはAndre Doxの小さな独立スタジオです。ウェブサイトやアプリを制作し、ドメイン設定や繰り返し作業の自動化もお手伝いします。">
     <title>KeyOne Studio · Andre Dox</title>
-    <link rel="stylesheet" href="/styles.css?v=20">
+    <link rel="stylesheet" href="/styles.css?v=21">
   <link rel="canonical" href="https://www.keyone.cz/ja">
 
     <link rel="alternate" hreflang="cs" href="https://www.keyone.cz/cs">
@@ -26,7 +26,7 @@
     <link rel="alternate" hreflang="x-default" href="https://www.keyone.cz/">
     <link rel="icon" href="/keyone-studio-icon.png" type="image/png" sizes="64x64">
 </head>
-  <body>
+  <body class="studio-home">
     <a class="skip" href="#obsah">コンテンツへ移動</a>
 
     <aside class="launch-bar" aria-labelledby="photosfinder-banner-title">
@@ -54,14 +54,12 @@
       <section class="shell hero">
         <div class="herotext">
           <p class="eyebrow"><span></span> アンドレ・ドックスの独立スタジオ</p>
-          <h1>ルーティンを減らし、<br><em>創造する余白を。</em></h1>
-          <p class="intro">オーダーメイドのアプリや自動化を開発し、仕事でのAI活用を教えています。</p>
+          <h1>ウェブサイトとアプリの制作</h1>
+          <p class="intro">KeyONE StudioはAndre Doxの小さな独立スタジオです。ウェブサイトやアプリを制作し、ドメイン設定や繰り返し作業の自動化もお手伝いします。</p>
           <div class="actions">
             <a class="button" href="#kontakt">プロジェクトを相談する</a>
+            <a class="studio-secondary" href="#projekty">プロジェクトを見る <span aria-hidden="true">↓</span></a>
           </div>
-        </div>
-        <div class="heroart" aria-hidden="true">
-          <img src="/keyone-emblem.webp" width="640" height="640" alt="">
         </div>
       </section>
       <section id="sluzby" class="light">
@@ -70,14 +68,24 @@
           <h2>お手伝いできること</h2>
           <div class="service-list">
             <article>
-              <span class="glyph" aria-hidden="true">✳</span>
-              <h3>AIコンサルティング</h3>
-              <p>実際の課題に合わせてツールを選び、一緒に試します。</p>
+              <span class="service-index" aria-hidden="true">01</span>
+              <h3>ウェブサイト制作</h3>
+              <p>事業サイト、ポートフォリオ、製品ページをデザインからスマートフォン対応、公開までお手伝いします。</p>
             </article>
             <article>
-              <span class="glyph" aria-hidden="true">⌘</span>
-              <h3>オーダーメイド開発</h3>
-              <p>定型業務の自動化から最初の試作品まで、解決したい課題から始めます。</p>
+              <span class="service-index" aria-hidden="true">02</span>
+              <h3>ドメイン登録</h3>
+              <p>ドメインの選定と登録、DNSの設定、ウェブサイトやメールとの連携をサポートします。</p>
+            </article>
+            <article>
+              <span class="service-index" aria-hidden="true">03</span>
+              <h3>アプリ開発</h3>
+              <p>Apple（macOS、iOS）、Microsoft Windows、Android向けのアプリ。まず必要な機能を整理します。</p>
+            </article>
+            <article>
+              <span class="service-index" aria-hidden="true">04</span>
+              <h3>自動化とAI</h3>
+              <p>普段使っているツールを連携し、書類やファイルの処理などの繰り返し作業を減らします。</p>
             </article>
           </div>
         </div>
@@ -86,20 +94,42 @@
         <p class="eyebrow"><span></span> スタジオの仕事</p>
         <h2>主なプロジェクト</h2>
         <div class="projects">
-          <article class="project project-featured">
-            <img class="pf-icon" src="/photosfinder-icon.png" width="112" height="112" alt="PhotosFinder">
-            <div>
-              <p class="tag">macOS 14+</p>
-              <h3>PhotosFinder</h3>
-              <p>「写真」のアルバムをFinderで直接閲覧。スマートフィルター、星評価、お気に入り、2ペインFinder Manager、オリジナル書き出しに対応。</p>
-              <p id="finder-manager"><strong>開発中：独立した Finder Manager アプリ</strong><br>
-              PhotosFinder の2ペインでファイルや「写真」アプリのアルバムを管理できる Finder Manager を、独立した Mac アプリとして準備しています。リリース後は、PhotosFinder の月額または年額サブスクリプションが有効な間、追加料金なしで利用できます。買い切りの単体ライセンスも提供予定です。</p>
-              <div class="product-actions">
+          <article class="project studio-feature">
+            <div class="studio-project-heading">
+              <img src="/photosfinder-icon.png" width="42" height="42" alt="">
+              <div><p class="tag">macOS 14+</p><h3>PhotosFinder</h3></div>
+            </div>
+            <p>「写真」のアルバムをFinderで直接閲覧。スマートフィルター、星評価、お気に入り、2ペインFinder Manager、オリジナル書き出しに対応。</p>
+            <div class="product-actions">
                 <a class="pf-cta" href="https://shop.photosfinder.eu/ja/photosfinder/account">ライセンスを購入</a>
                 <a class="pf-details" href="https://www.photosfinder.eu/ja/photosfinder/">詳しく見る <span aria-hidden="true">→</span></a>
               </div>
-            </div>
-            <video class="pf-video" controls playsinline preload="metadata" poster="/photosfinder-teaser-2026.jpg" src="/photosfinder-teaser-2026.mp4"></video>
+            <details class="studio-preview">
+              <summary>デモを見る</summary>
+              <video class="pf-video" controls playsinline preload="none" poster="/photosfinder-teaser-2026.jpg" src="/photosfinder-teaser-2026.mp4"></video>
+              <p id="finder-manager"><strong>開発中：独立した Finder Manager アプリ</strong><br>
+              PhotosFinder の2ペインでファイルや「写真」アプリのアルバムを管理できる Finder Manager を、独立した Mac アプリとして準備しています。リリース後は、PhotosFinder の月額または年額サブスクリプションが有効な間、追加料金なしで利用できます。買い切りの単体ライセンスも提供予定です。</p>
+            </details>
+          </article>
+          <article class="project">
+            <p class="tag">開発中</p>
+            <h3>DOX Browser</h3>
+            <p>DOXの作業ツールにアクセスできるMac向けブラウザー。</p>
+          </article>
+          <article class="project">
+            <p class="tag">社内ワークスペース</p>
+            <h3>DOX Workspace</h3>
+            <p>スタジオのタスク、サイト、進行中のプロジェクトをまとめる作業スペースです。</p>
+          </article>
+          <article class="project">
+            <p class="tag">開発中</p>
+            <h3>DOX Storage Hub</h3>
+            <p>内蔵・外付けドライブ上のファイルを、ドライブを接続していないときも探せるカタログ。</p>
+          </article>
+          <article class="project">
+            <p class="tag">非公開の試作品</p>
+            <h3>DOX HUB</h3>
+            <p>プロジェクト、サイト、ツールをまとめる社内ダッシュボードです。元データは非公開の作業スペースに残ります。</p>
           </article>
           <article class="project">
             <p class="tag">社内向け自動化</p>
@@ -110,56 +140,46 @@
               <p>同じ書類が2回届いても、元のPDFは1部だけ保存されます。</p>
             </details>
           </article>
-          <article class="project">
-            <p class="tag">非公開の試作品</p>
-            <h3>DOX HUB</h3>
-            <p>プロジェクト、サイト、ツールをまとめる社内ダッシュボードです。元データは非公開の作業スペースに残ります。</p>
-          </article>
-          <article class="project">
-            <p class="tag">構想</p>
-            <h3>KeyOneアプリ</h3>
-            <p>スマートフォン、腕時計、パソコンが、パスワードなしでログインするための一つの鍵になります。</p>
-            <a class="textlink" href="/cs/aplikace-keyone/" hreflang="cs">アプリについて</a>
-          </article>
-          <article class="project">
-            <p class="tag">開発中</p>
-            <h3>DRIVER HUB</h3>
-            <p>配達員やドライバー向けの業務ダッシュボードです。最初の検証ではWoltでの総収入を扱います。</p>
-          </article>
-          <article class="project">
-            <p class="tag">社内ワークスペース</p>
-            <h3>DOX Workspace</h3>
-            <p>スタジオのタスク、サイト、進行中のプロジェクトをまとめる作業スペースです。</p>
-          </article>
-          <article class="project">
-            <p class="tag">開発ツール</p>
-            <h3>Andre Dox Studio</h3>
-            <p>さまざまな端末で画面をプレビューできます。</p>
-          </article>
-          <article class="project">
-            <p class="tag">コミュニティプロジェクト</p>
-            <h3>PrideHub</h3>
-            <p>プラハのLGBTQ+イベント、会場、コミュニティ情報を紹介します。</p>
-          </article>
-          <article class="project">
-            <p class="tag">コミュニティアプリ</p>
-            <h3>BoysHub</h3>
-            <p>ウェブとモバイル向けのコミュニティプロジェクトです。</p>
-          </article>
-          <article class="project">
-            <p class="tag">ウェブアプリ</p>
-            <h3>Chci PrEP</h3>
-            <p>PrEPに関するチェコの独立した情報プロジェクトです。</p>
-          </article>
-          <article class="project">
-            <p class="tag">映画プロジェクト</p>
-            <h3>Kinks Prague</h3>
-            <p>プラハの映像制作プロジェクトです。</p>
-          </article>
         </div>
         <details class="more-projects">
           <summary>その他のプロジェクト</summary>
           <ul class="project-list">
+            <li>
+              <p class="tag">構想</p>
+            <h3>KeyOneアプリ</h3>
+            <p>スマートフォン、腕時計、パソコンが、パスワードなしでログインするための一つの鍵になります。</p>
+            <a class="textlink" href="/cs/aplikace-keyone/" hreflang="cs">アプリについて</a>
+            </li>
+            <li>
+              <p class="tag">開発中</p>
+            <h3>DRIVER HUB</h3>
+            <p>配達員やドライバー向けの業務ダッシュボードです。最初の検証ではWoltでの総収入を扱います。</p>
+            </li>
+            <li>
+              <p class="tag">開発ツール</p>
+            <h3>Andre Dox Studio</h3>
+            <p>さまざまな端末で画面をプレビューできます。</p>
+            </li>
+            <li>
+              <p class="tag">コミュニティプロジェクト</p>
+            <h3>PrideHub</h3>
+            <p>プラハのLGBTQ+イベント、会場、コミュニティ情報を紹介します。</p>
+            </li>
+            <li>
+              <p class="tag">コミュニティアプリ</p>
+            <h3>BoysHub</h3>
+            <p>ウェブとモバイル向けのコミュニティプロジェクトです。</p>
+            </li>
+            <li>
+              <p class="tag">ウェブアプリ</p>
+            <h3>Chci PrEP</h3>
+            <p>PrEPに関するチェコの独立した情報プロジェクトです。</p>
+            </li>
+            <li>
+              <p class="tag">映画プロジェクト</p>
+            <h3>Kinks Prague</h3>
+            <p>プラハの映像制作プロジェクトです。</p>
+            </li>
             <li>
               <h3>DOX Film Studio</h3>
               <p>映画の準備と制作に使うツールです。</p>
