@@ -12,3 +12,15 @@ Statický vícejazyčný web **KeyONE / KeyONE Studio** publikovaný přes GitHu
 ## Využití v DOX ekosystému
 
 Centrální **vícejazyčný rozcestník, brand assety a distribuční šablona** pro webovou prezentaci produktů KeyONE a DOX.
+
+
+## Aktuální schválená značka a produktový katalog
+
+Hlavička a patička používají modrý horizontální wordmark ze schválených assetů
+KeyONE Studio v PhotosFinderu (zdroj 960 × 400). Čtvercový favicon je zmenšenina
+celého schváleného čtvercového loga, bez ořezu. Všechny nové PNG mají před
+publikováním odstraněná popisná metadata; obrazová data a barevné chunky jsou
+nezměněné. Ověření: `python3 tests/validate_portfolio.py`.
+
+Katalog odděluje webovou verzi PhotosFinderu od čekající kontroly v Mac App Storu,
+DOX DOCK od dosud nezahájeného prodeje a vývojové projekty bez nákupních odkazů.

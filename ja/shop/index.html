@@ -6,7 +6,7 @@
     <meta name="theme-color" content="#005ce6">
     <meta name="description" content="スタジオのデジタル製品。">
     <title>ショップ · KeyONE Studio</title>
-    <link rel="stylesheet" href="/styles.css?v=23">
+    <link rel="stylesheet" href="/styles.css?v=24">
     <link rel="canonical" href="https://www.keyone.cz/ja/shop/">
     <link rel="alternate" hreflang="cs" href="https://www.keyone.cz/cs/obchod/">
     <link rel="alternate" hreflang="en" href="https://www.keyone.cz/en/shop/">
@@ -17,7 +17,7 @@
     <link rel="alternate" hreflang="pt" href="https://www.keyone.cz/pt/loja/">
     <link rel="alternate" hreflang="ja" href="https://www.keyone.cz/ja/shop/">
     <link rel="alternate" hreflang="x-default" href="https://www.keyone.cz/cs/obchod/">
-    <link rel="icon" href="/keyone-studio-icon.png" type="image/png" sizes="64x64">
+    <link rel="icon" href="/keyone-approved-favicon-64.png" type="image/png" sizes="64x64">
     <script defer src="/studio-links.js"></script>
 </head>
   <body class="studio-home">
@@ -25,7 +25,7 @@
 
     <header>
       <div class="shell top">
-        <a class="brand" href="/ja" aria-label="KeyONE Studio ホーム"><img src="/keyone-wordmark-blue.svg" width="720" height="241" alt=""></a>
+        <a class="brand" href="/ja" aria-label="KeyONE Studio ホーム"><img src="/keyone-blue-wordmark-480.png" srcset="/keyone-blue-wordmark-240.png 240w, /keyone-blue-wordmark-480.png 480w, /keyone-blue-wordmark-960.png 960w" sizes="(max-width: 760px) 140px, 200px" width="960" height="400" alt=""></a>
         <nav class="studio-nav" aria-label="メインナビゲーション">
           <a href="/ja/">ホーム</a>
           <a href="/ja/services/">サービス</a>
@@ -45,23 +45,32 @@
               <img src="/photosfinder-icon.png" width="42" height="42" alt="">
               <div><p class="tag">macOS 14+</p><h3>PhotosFinder</h3></div>
             </div>
+            <p class="release-note">ウェブ版1.0.2は入手できます。Mac App Store版はAppleの審査待ちです。</p>
             <p>「写真」のアルバムをFinderで直接閲覧。スマートフィルター、星評価、お気に入り、2ペインFinder Manager、オリジナル書き出しに対応。</p>
-            <ul class="pf-highlights"><li>アルバム、サブフォルダ、共有アルバム、GPS撮影地、年別をFinderサイドバーに表示（クイックルック・7色フォルダタグ対応）。</li><li>高度なフィルター（Live Photos、パノラマ、スロー、シネマティック、RAW/HEIC/AVIF/MOV/MP4、100MP+、8K）とGPSマップ。</li><li>1〜5★評価、写真ごとの7色カラーラベル、「写真」アプリと双方向同期するお気に入り（♥）、書き出し対応のカスタム名。</li><li>2ペインのFinder Manager：アルバムとMacフォルダの並列操作、一括リネーム、パネル比較、設定保護付きの安全な削除。</li><li>無劣化オリジナル書き出し、13種のSNSプリセット、クラウド/ローカル上の写真・動画を直接圧縮＆形式変換。</li><li>高速ローカルSQLiteインデックス、メニューバー表示、ライト/ダークモード、クラウド送信なしの100%ローカル処理。</li></ul>
+            <ul class="pf-highlights"><li>アルバム、サブフォルダ、共有アルバム、GPS撮影地、年別をFinderサイドバーに表示（クイックルック・7色フォルダタグ対応）。</li><li>高度なフィルター（Live Photos、パノラマ、スロー、シネマティック、RAW/HEIC/AVIF/MOV/MP4、100MP+、8K）とGPSマップ。</li><li>1〜5★評価、写真ごとの7色カラーラベル、「写真」アプリと双方向同期するお気に入り（♥）、書き出し対応のカスタム名。</li><li>2ペインのFinder Manager：アルバムとMacフォルダの並列操作、一括リネーム、パネル比較、設定保護付きの安全な削除。</li><li>オリジナルの高品質書き出しとSNS向けプリセット。</li><li>ローカルSQLiteインデックス、任意のメニューバー表示、ライト／ダークモード。</li></ul>
             <div class="product-actions">
-                <a class="pf-cta" href="https://shop.photosfinder.eu/ja/photosfinder/account">ライセンスを購入</a>
+                <a class="pf-cta" href="https://shop.photosfinder.eu/ja/photosfinder/account">ウェブ版ライセンス</a>
                 <a class="pf-details" href="https://www.photosfinder.eu/ja/photosfinder/">詳しく見る <span aria-hidden="true">→</span></a>
               </div>
             <details class="studio-preview">
               <summary>デモを見る</summary>
               <video class="pf-video" controls playsinline preload="none" poster="/photosfinder-teaser-2026.jpg" src="/photosfinder-teaser-2026.mp4"></video>
               <p id="finder-manager"><strong>開発中：独立した Finder Manager アプリ</strong><br>
-              PhotosFinder の2ペインでファイルや「写真」アプリのアルバムを管理できる Finder Manager を、独立した Mac アプリとして準備しています。リリース後は、PhotosFinder の月額または年額サブスクリプションが有効な間、追加料金なしで利用できます。買い切りの単体ライセンスも提供予定です。</p>
+              独立アプリはまだリリースされていません。PhotosFinderの月額または年額サブスクリプションへの追加と、買い切りの単体ライセンスを予定しています。</p>
             </details>
-          </article></div>
+          </article>
+          <article class="project" data-product="dox-dock" id="dox-dock">
+            <p class="tag">Apple に審査申請済み</p>
+            <h3>DOX DOCK</h3>
+            <p>Mac のアプリをフォルダに整理し、よく使うツールを手元に。バージョン2.5.0（ビルド20）はAppleに審査申請済みで、販売はまだ始まっていません。</p>
+            <p class="planned-price">チェコでの予定価格：発売時299 CZK、その後399 CZK。買い切りライセンスで、サブスクリプションはありません。価格と提供開始は承認後に確定します。</p>
+            <a class="textlink" href="https://cxfqx5hm74-coder.github.io/dox-dock-web/">アプリについて</a>
+          </article>
+        </div>
       </section>
     </main>
     <footer class="shell foot">
-      <a class="brand" href="/ja" aria-label="KeyONE Studio ホーム"><img src="/keyone-wordmark-blue.svg" width="720" height="241" alt=""></a>
+      <a class="brand" href="/ja" aria-label="KeyONE Studio ホーム"><img src="/keyone-blue-wordmark-480.png" srcset="/keyone-blue-wordmark-240.png 240w, /keyone-blue-wordmark-480.png 480w, /keyone-blue-wordmark-960.png 960w" sizes="(max-width: 760px) 140px, 200px" width="960" height="400" alt=""></a>
       <span>Andre Dox</span>
     </footer>
   </body>

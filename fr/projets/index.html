@@ -6,7 +6,7 @@
     <meta name="theme-color" content="#005ce6">
     <meta name="description" content="KeyONE Studio est le petit studio indépendant d’Andre Dox. Je crée des sites et des applications, j’aide à configurer les domaines et j’automatise les tâches répétitives.">
     <title>Projets sélectionnés · KeyONE Studio</title>
-    <link rel="stylesheet" href="/styles.css?v=23">
+    <link rel="stylesheet" href="/styles.css?v=24">
     <link rel="canonical" href="https://www.keyone.cz/fr/projets/">
     <link rel="alternate" hreflang="cs" href="https://www.keyone.cz/cs/projekty/">
     <link rel="alternate" hreflang="en" href="https://www.keyone.cz/en/projects/">
@@ -17,7 +17,7 @@
     <link rel="alternate" hreflang="pt" href="https://www.keyone.cz/pt/projetos/">
     <link rel="alternate" hreflang="ja" href="https://www.keyone.cz/ja/projects/">
     <link rel="alternate" hreflang="x-default" href="https://www.keyone.cz/cs/projekty/">
-    <link rel="icon" href="/keyone-studio-icon.png" type="image/png" sizes="64x64">
+    <link rel="icon" href="/keyone-approved-favicon-64.png" type="image/png" sizes="64x64">
     <script defer src="/studio-links.js"></script>
 </head>
   <body class="studio-home">
@@ -25,7 +25,7 @@
 
     <header>
       <div class="shell top">
-        <a class="brand" href="/fr" aria-label="KeyONE Studio, accueil"><img src="/keyone-wordmark-blue.svg" width="720" height="241" alt=""></a>
+        <a class="brand" href="/fr" aria-label="KeyONE Studio, accueil"><img src="/keyone-blue-wordmark-480.png" srcset="/keyone-blue-wordmark-240.png 240w, /keyone-blue-wordmark-480.png 480w, /keyone-blue-wordmark-960.png 960w" sizes="(max-width: 760px) 140px, 200px" width="960" height="400" alt=""></a>
         <nav class="studio-nav" aria-label="Navigation principale">
           <a href="/fr/">Accueil</a>
           <a href="/fr/services/">Services</a>
@@ -45,28 +45,45 @@
               <img src="/photosfinder-icon.png" width="42" height="42" alt="">
               <div><p class="tag">macOS 14+</p><h3>PhotosFinder</h3></div>
             </div>
+            <p class="release-note">La version web 1.0.2 est disponible. La version Mac App Store est en attente d’examen par Apple.</p>
             <p>Parcourez vos albums Photos directement dans le Finder. Filtres intelligents, notes par étoiles, favoris, Finder Manager à double panneau et export des originaux.</p>
-            <ul class="pf-highlights"><li>Albums, sous-dossiers, albums partagés, lieux GPS et années dans le Finder avec Coup d’œil et 7 couleurs de dossiers.</li><li>Filtres avancés (Live Photos, panoramas, ralenti, mode Cinématique, RAW/HEIC/AVIF/MOV/MP4, 100+ Mpx, 8K, durée) et carte GPS.</li><li>Notes 1–5★, 7 étiquettes de couleur par photo, Favoris (♥) synchronisés avec Photos et noms personnalisés à l’export.</li><li>Finder Manager à double panneau : Photos et dossiers Mac côte à côte, renommage par lot, comparaison et suppression protégée.</li><li>Export des originaux intacts, 13 préréglages sociaux et compression/conversion photo &amp; vidéo directe sur le cloud ou en local.</li><li>Index SQLite local rapide, icône de barre des menus, mode clair/sombre et fonctionnement 100 % local sans cloud.</li></ul>
+            <ul class="pf-highlights"><li>Albums, sous-dossiers, albums partagés, lieux GPS et années dans le Finder avec Coup d’œil et 7 couleurs de dossiers.</li><li>Filtres avancés (Live Photos, panoramas, ralenti, mode Cinématique, RAW/HEIC/AVIF/MOV/MP4, 100+ Mpx, 8K, durée) et carte GPS.</li><li>Notes 1–5★, 7 étiquettes de couleur par photo, Favoris (♥) synchronisés avec Photos et noms personnalisés à l’export.</li><li>Finder Manager à double panneau : Photos et dossiers Mac côte à côte, renommage par lot, comparaison et suppression protégée.</li><li>Export des originaux en pleine qualité et préréglages pour les réseaux sociaux.</li><li>Index SQLite local, icône de barre des menus facultative et thème clair/sombre.</li></ul>
             <div class="product-actions">
-                <a class="pf-cta" href="https://shop.photosfinder.eu/fr/photosfinder/account">Acheter une licence</a>
+                <a class="pf-cta" href="https://shop.photosfinder.eu/fr/photosfinder/account">Licence web</a>
                 <a class="pf-details" href="https://www.photosfinder.eu/fr/photosfinder/">En savoir plus <span aria-hidden="true">→</span></a>
               </div>
             <details class="studio-preview">
               <summary>Voir la démo</summary>
               <video class="pf-video" controls playsinline preload="none" poster="/photosfinder-teaser-2026.jpg" src="/photosfinder-teaser-2026.mp4"></video>
               <p id="finder-manager"><strong>En préparation : Finder Manager en application autonome</strong><br>
-              Le gestionnaire à deux volets de PhotosFinder, conçu pour les fichiers et les albums de Photos, est en cours de préparation comme application Mac autonome. Après sa sortie, elle sera incluse sans supplément avec un abonnement mensuel ou annuel actif à PhotosFinder. Nous prévoyons aussi une licence séparée à achat unique.</p>
+              L’application autonome n’est pas encore sortie. Nous prévoyons de l’inclure dans un abonnement mensuel ou annuel actif à PhotosFinder et d’offrir une licence distincte à achat unique.</p>
             </details>
           </article>
-          <article class="project">
-            <p class="tag">Build traité dans App Store Connect</p>
+          <article class="project" data-product="dox-dock" id="dox-dock">
+            <p class="tag">Soumis à Apple pour examen</p>
             <h3>DOX DOCK</h3>
-            <p>Organisez vos applications Mac dans des dossiers et gardez vos outils préférés à portée de main. La sortie est en préparation ; l’application n’est pas encore disponible sur le Mac App Store.</p>
+            <p>Organisez vos applications Mac dans des dossiers et gardez vos outils préférés à portée de main. La version 2.5.0 (build 20) a été soumise à Apple ; la vente n’a pas encore commencé.</p>
+            <p class="planned-price">Prix prévu en Tchéquie : 299 CZK au lancement, puis 399 CZK. Licence unique, sans abonnement. Prix et disponibilité après approbation.</p>
             <a class="textlink" href="https://cxfqx5hm74-coder.github.io/dox-dock-web/">À propos de l’application</a>
+          </article>
+          <article class="project" data-product="history-future">
+            <p class="tag">En développement · pas encore en vente</p>
+            <h3>History &amp; Future</h3>
+            <p>Un jeu de stratégie historique en développement, en cours de préparation et de test.</p>
+          </article>
+          <article class="project" data-product="dox-uklid">
+            <p class="tag">En développement · pas encore en vente</p>
+            <h3>DOX Úklid</h3>
+            <p>Un outil d’organisation et de rangement des fichiers, en développement et en test.</p>
+          </article>
+          <article class="project" data-product="airport-ai">
+            <p class="tag">En développement · pas encore en vente</p>
+            <h3>Airport AI</h3>
+            <p>Un espace de travail autonome pour coordonner les projets et tâches IA. La version pilote est en test.</p>
           </article>
           <article class="project">
             <p class="tag">En développement</p>
-            <h3>DOX Browser</h3>
+            <h3>DOX BROWSER INFINITE</h3>
             <p>Un navigateur pour Mac qui donne accès aux outils de travail DOX.</p>
           </article>
           <article class="project">
@@ -177,7 +194,7 @@
       </section>
     </main>
     <footer class="shell foot">
-      <a class="brand" href="/fr" aria-label="KeyONE Studio, accueil"><img src="/keyone-wordmark-blue.svg" width="720" height="241" alt=""></a>
+      <a class="brand" href="/fr" aria-label="KeyONE Studio, accueil"><img src="/keyone-blue-wordmark-480.png" srcset="/keyone-blue-wordmark-240.png 240w, /keyone-blue-wordmark-480.png 480w, /keyone-blue-wordmark-960.png 960w" sizes="(max-width: 760px) 140px, 200px" width="960" height="400" alt=""></a>
       <span>Andre Dox</span>
     </footer>
   </body>

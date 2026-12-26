@@ -6,7 +6,7 @@
     <meta name="theme-color" content="#005ce6">
     <meta name="description" content="KeyONE Studio je malé nezávislé studio Andre Doxe. Tvořím weby a aplikace, pomáhám s doménami a automatizuji práci, která se zbytečně opakuje.">
     <title>Vybrané projekty · KeyONE Studio</title>
-    <link rel="stylesheet" href="/styles.css?v=23">
+    <link rel="stylesheet" href="/styles.css?v=24">
     <link rel="canonical" href="https://www.keyone.cz/cs/projekty/">
     <link rel="alternate" hreflang="cs" href="https://www.keyone.cz/cs/projekty/">
     <link rel="alternate" hreflang="en" href="https://www.keyone.cz/en/projects/">
@@ -17,7 +17,7 @@
     <link rel="alternate" hreflang="pt" href="https://www.keyone.cz/pt/projetos/">
     <link rel="alternate" hreflang="ja" href="https://www.keyone.cz/ja/projects/">
     <link rel="alternate" hreflang="x-default" href="https://www.keyone.cz/cs/projekty/">
-    <link rel="icon" href="/keyone-studio-icon.png" type="image/png" sizes="64x64">
+    <link rel="icon" href="/keyone-approved-favicon-64.png" type="image/png" sizes="64x64">
     <script defer src="/studio-links.js"></script>
 </head>
   <body class="studio-home">
@@ -25,7 +25,7 @@
 
     <header>
       <div class="shell top">
-        <a class="brand" href="/cs" aria-label="KeyONE Studio, úvod"><img src="/keyone-wordmark-blue.svg" width="720" height="241" alt=""></a>
+        <a class="brand" href="/cs" aria-label="KeyONE Studio, úvod"><img src="/keyone-blue-wordmark-480.png" srcset="/keyone-blue-wordmark-240.png 240w, /keyone-blue-wordmark-480.png 480w, /keyone-blue-wordmark-960.png 960w" sizes="(max-width: 760px) 140px, 200px" width="960" height="400" alt=""></a>
         <nav class="studio-nav" aria-label="Hlavní navigace">
           <a href="/cs/">Úvod</a>
           <a href="/cs/sluzby/">Služby</a>
@@ -45,28 +45,45 @@
               <img src="/photosfinder-icon.png" width="42" height="42" alt="">
               <div><p class="tag">macOS 14+</p><h3>PhotosFinder</h3></div>
             </div>
+            <p class="release-note">Webová verze 1.0.2 je dostupná. Verze pro Mac App Store čeká na posouzení Applu.</p>
             <p>Alba ze systémové knihovny Fotek přímo ve Finderu. Chytré filtry, hodnocení hvězdičkami, oblíbené, integrovaný dvoupanelový Finder Manager a export originálů i presetů pro sociální sítě.</p>
-            <ul class="pf-highlights"><li>Alba, podsložky, Sdílená alba, Místa s GPS i roky přímo v postranním panelu Finderu + Quick Look a 7 barev složek.</li><li>Pokročilé filtry (Live Photos, panoramata, zpomalená videa, Filmový režim, RAW/HEIC/AVIF/MOV/MP4, 100+ Mpx, 8K, délka videa) a mapa GPS.</li><li>Hodnocení 1–5★, 7 barevných štítků jednotlivých fotek, synchronizace Oblíbených (♥) s Fotkami a vlastní názvy pro export.</li><li>Dvoupanelový Finder Manager: přenosy mezi Fotkami a složkami na Macu, hromadné přejmenování, porovnání panelů a chráněné mazání.</li><li>Export plných originálů, 13 předvoleb pro sociální sítě a přímá komprese i převod formátů fotek/videí na cloudu či disku.</li><li>Rychlý lokální SQLite index, volitelná ikona v menu baru, světlý/tmavý režim a 100% lokální zpracování bez cloudu.</li></ul>
+            <ul class="pf-highlights"><li>Alba, podsložky, Sdílená alba, Místa s GPS i roky přímo v postranním panelu Finderu + Quick Look a 7 barev složek.</li><li>Pokročilé filtry (Live Photos, panoramata, zpomalená videa, Filmový režim, RAW/HEIC/AVIF/MOV/MP4, 100+ Mpx, 8K, délka videa) a mapa GPS.</li><li>Hodnocení 1–5★, 7 barevných štítků jednotlivých fotek, synchronizace Oblíbených (♥) s Fotkami a vlastní názvy pro export.</li><li>Dvoupanelový Finder Manager: přenosy mezi Fotkami a složkami na Macu, hromadné přejmenování, porovnání panelů a chráněné mazání.</li><li>Export plných originálů a předvolby pro sociální sítě.</li><li>Lokální SQLite index, volitelná ikona v menu baru a světlý/tmavý režim.</li></ul>
             <div class="product-actions">
-                <a class="pf-cta" href="https://shop.photosfinder.eu/photosfinder/ucet">Koupit licenci</a>
+                <a class="pf-cta" href="https://shop.photosfinder.eu/photosfinder/ucet">Webová licence</a>
                 <a class="pf-details" href="https://www.photosfinder.eu/">Jak PhotosFinder funguje <span aria-hidden="true">→</span></a>
               </div>
             <details class="studio-preview">
               <summary>Přehrát ukázku</summary>
               <video class="pf-video" controls playsinline preload="none" poster="/photosfinder-teaser-2026.jpg" src="/photosfinder-teaser-2026.mp4"></video>
               <p id="finder-manager"><strong>Připravujeme samostatný Finder Manager</strong><br>
-              Dvoupanelový správce souborů a alb z Fotek, který znáš z PhotosFinderu, chystáme i jako samostatnou aplikaci pro Mac. S aktivním měsíčním nebo ročním předplatným PhotosFinderu ji po vydání budeš moct používat bez příplatku. Pro ostatní plánujeme samostatnou jednorázovou licenci.</p>
+              Samostatná aplikace zatím není vydána. Plánujeme její zahrnutí do aktivního měsíčního nebo ročního předplatného PhotosFinderu a vlastní jednorázovou licenci.</p>
             </details>
           </article>
-          <article class="project">
-            <p class="tag">Sestavení zpracováno v App Store Connect</p>
+          <article class="project" data-product="dox-dock" id="dox-dock">
+            <p class="tag">Odesláno Applu ke kontrole</p>
             <h3>DOX DOCK</h3>
-            <p>Organizujte aplikace na Macu do přehledných složek a mějte oblíbené nástroje po ruce. Vydání připravujeme; aplikace zatím není v Mac App Storu dostupná.</p>
+            <p>Organizuj aplikace na Macu do přehledných složek a měj oblíbené nástroje po ruce. Verze 2.5.0 (build 20) byla odeslána ke kontrole Applu; prodej zatím nebyl zahájen.</p>
+            <p class="planned-price">Plánovaná cena v ČR: 299 Kč při uvedení, později 399 Kč. Jednorázová licence, bez předplatného. Cena a dostupnost po schválení.</p>
             <a class="textlink" href="https://cxfqx5hm74-coder.github.io/dox-dock-web/">O aplikaci</a>
+          </article>
+          <article class="project" data-product="history-future">
+            <p class="tag">Ve vývoji · zatím není k prodeji</p>
+            <h3>History &amp; Future</h3>
+            <p>Historická strategická hra ve vývoji. Připravujeme a testujeme ji před vydáním.</p>
+          </article>
+          <article class="project" data-product="dox-uklid">
+            <p class="tag">Ve vývoji · zatím není k prodeji</p>
+            <h3>DOX Úklid</h3>
+            <p>Nástroj pro organizaci a úklid souborů. Funkce jsou ve fázi vývoje a testování.</p>
+          </article>
+          <article class="project" data-product="airport-ai">
+            <p class="tag">Ve vývoji · zatím není k prodeji</p>
+            <h3>Airport AI</h3>
+            <p>Samostatná pracovní plocha pro koordinaci projektů a úloh AI. Pilotní verze se testuje.</p>
           </article>
           <article class="project">
             <p class="tag">Ve vývoji</p>
-            <h3>DOX Browser</h3>
+            <h3>DOX BROWSER INFINITE</h3>
             <p>Prohlížeč pro Mac s přístupem k pracovním nástrojům DOX.</p>
           </article>
           <article class="project">
@@ -177,7 +194,7 @@
       </section>
     </main>
     <footer class="shell foot">
-      <a class="brand" href="/cs" aria-label="KeyONE Studio, úvod"><img src="/keyone-wordmark-blue.svg" width="720" height="241" alt=""></a>
+      <a class="brand" href="/cs" aria-label="KeyONE Studio, úvod"><img src="/keyone-blue-wordmark-480.png" srcset="/keyone-blue-wordmark-240.png 240w, /keyone-blue-wordmark-480.png 480w, /keyone-blue-wordmark-960.png 960w" sizes="(max-width: 760px) 140px, 200px" width="960" height="400" alt=""></a>
       <span>Andre Dox</span>
     </footer>
   </body>
